@@ -13,4 +13,6 @@ Infinite Health Code:
 statusbar.value = (number)
 
 Credits Code: let textSprite = textsprite.create(“Credits”)
-ler textSprite2 = textsprite.create(“Rodney Thomas - Development”)
+***
+
+let textSprite2 = textsprite.create(“Rodney Thomas - Development”)
