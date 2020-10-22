@@ -11,3 +11,6 @@ First off, [Fork the repository](https://github.com/tabletopgame/adventuresawake
 
 Infinite Health Code:
 statusbar.value = (number)
+
+Credits Code: let textSprite = textsprite.create(“Credits”)
+ler textSprite2 = textsprite.create(“Rodney Thomas - Development”)
