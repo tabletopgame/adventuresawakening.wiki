@@ -6,4 +6,8 @@
 
 ***
 
-First off, [Fork the repository](https://github.com/tabletopgame/adventuresawakening). Once you have done that, start editing! There is many things you can do, you can extend the game, make attacking system, and so much more!
+First off, [Fork the repository](https://github.com/tabletopgame/adventuresawakening). Once you have done that, start editing! There is many things you can do, you can extend the game, make attacking system, and so much more! 
+
+
+Infinite Health Code:
+statusbar.value = (number)
