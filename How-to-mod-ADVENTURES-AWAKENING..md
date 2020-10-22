@@ -6,4 +6,4 @@
 
 ***
 
-First off, fork our repository!
+First off, [Fork the repository](https://github.com/tabletopgame/adventuresawakening). Once you have done that, start editing! 
